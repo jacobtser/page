@@ -1,0 +1,341 @@
+/* Base Styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header Styles */
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #2c3e50;
+  color: white;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logout-button {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.logout-button:hover {
+  background-color: #c0392b;
+}
+
+/* Navigation */
+.main-nav {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  padding: 10px 20px;
+  background-color: #ecf0f1;
+  border-radius: 8px;
+}
+
+.main-nav a {
+  color: #2c3e50;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+.main-nav a:hover {
+  background-color: #bdc3c7;
+}
+
+/* Form Styles */
+.page-sender, .active-pages, .staff-list, .login-container {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.form-group textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+/* Priority Buttons */
+.priority-buttons {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.priority-button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: bold;
+}
+
+.priority-button:hover {
+  opacity: 0.9;
+}
+
+.priority-button.active {
+  transform: scale(1.02);
+  box-shadow: 0 0 0 2px rgba(0,0,0,0.2);
+}
+
+.emergency { background: #ffcccc; color: #d60000; }
+.normal { background: #fff3cc; color: #cc8e00; }
+.low { background: #e6ffcc; color: #2e7d32; }
+
+.send-button {
+  background: #4CAF50;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  width: 100%;
+  font-size: 16px;
+  transition: background 0.2s;
+}
+
+.send-button:hover {
+  background: #3e8e41;
+}
+
+/* Active Pages List */
+.active-pages ul {
+  list-style: none;
+  padding: 0;
+}
+
+.active-pages li {
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  position: relative;
+  transition: all 0.2s;
+}
+
+.active-pages li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.priority-emergency { 
+  background: #ffebee;
+  border-left: 4px solid #f44336;
+}
+
+.priority-normal { 
+  background: #fff8e1;
+  border-left: 4px solid #ffc107;
+}
+
+.priority-low { 
+  background: #e8f5e9;
+  border-left: 4px solid #4caf50;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.department {
+  color: #666;
+  font-size: 0.9em;
+  margin-left: 5px;
+}
+
+.message {
+  margin-top: 5px;
+  white-space: pre-wrap;
+}
+
+.time {
+  font-size: 0.8em;
+  color: #666;
+}
+
+.acknowledge-button {
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 3px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.acknowledge-button:hover {
+  background: #2980b9;
+}
+
+.acknowledged-label {
+  color: #27ae60;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* Staff Directory */
+.staff-list table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.staff-list th, .staff-list td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.staff-list th {
+  background-color: #f2f2f2;
+  font-weight: bold;
+}
+
+.status {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.8em;
+  font-weight: bold;
+}
+
+.status.available {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.status.unavailable {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.filter-controls {
+  margin-bottom: 15px;
+}
+
+.filter-controls select {
+  margin-left: 10px;
+  padding: 5px;
+}
+
+/* Login Page */
+.login-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+}
+
+.login-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.login-button {
+  background: #3498db;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  width: 100%;
+  font-size: 16px;
+  transition: background 0.2s;
+}
+
+.login-button:hover {
+  background: #2980b9;
+}
+
+/* Messages */
+.success-message {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+}
+
+.error-message {
+  background-color: #f8d7da;
+  color: #721c24;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .app-header {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+  
+  .priority-buttons {
+    flex-direction: column;
+  }
+  
+  .staff-list table {
+    display: block;
+    overflow-x: auto;
+  }
+}

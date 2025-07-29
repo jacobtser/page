@@ -1,0 +1,23 @@
+# Django
+*.sqlite3
+*.pyc
+__pycache__/
+.env
+/backend/staticfiles/
+
+# Node
+node_modules/
+.npm
+package-lock.json
+
+# React
+.DS_Store
+.env.local
+.env.development
+.env.test
+.env.production
+/build
+
+# IDE
+.vscode/
+.idea/
