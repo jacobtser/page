@@ -4,9 +4,9 @@ import axios from 'axios';
 import Login from './components/Login';
 import Dashboard from './components/Dashboard';
 import PageSender from './components/PageSender';
-import ActivePages from './components/ActivePages';
+import ActivePages from './components/ActivatePages';
 import StaffList from './components/StaffList';
-import './App.css';
+import './app.css';
 
 // Set up axios defaults
 axios.defaults.baseURL = 'http://localhost:8000/api';
