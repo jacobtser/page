@@ -26,6 +26,7 @@ services:
     environment:
       DATABASE_URL: postgres://paging_user:securepassword123@db:5432/hospital_paging
       REDIS_URL: redis://redis:6379/0
+      DEBUG: "True"
 
   frontend:
     build: ./frontend
